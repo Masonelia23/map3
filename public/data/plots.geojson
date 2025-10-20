@@ -1,0 +1,235 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-001",
+        "plot_no": "Plot-001",
+        "price": 12000,
+        "size": 450,
+        "fill_color": "#f28cb1",
+        "description": "Corner plot near main road"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.129, 51.508],
+            [-0.1275, 51.508],
+            [-0.1275, 51.5068],
+            [-0.129, 51.5068],
+            [-0.129, 51.508]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-002",
+        "plot_no": "Plot-002",
+        "price": 10000,
+        "size": 420,
+        "fill_color": "#88cc88",
+        "description": "Quiet inner plot"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.127, 51.508],
+            [-0.1255, 51.508],
+            [-0.1255, 51.5068],
+            [-0.127, 51.5068],
+            [-0.127, 51.508]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-003",
+        "plot_no": "Plot-003",
+        "price": 15000,
+        "size": 500,
+        "fill_color": "#ffd166",
+        "description": "Larger plot with good frontage"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.129, 51.5066],
+            [-0.1275, 51.5066],
+            [-0.1275, 51.5054],
+            [-0.129, 51.5054],
+            [-0.129, 51.5066]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-004",
+        "plot_no": "Plot-004",
+        "price": 9000,
+        "size": 360,
+        "fill_color": "#a0c4ff",
+        "description": "Near communal area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.127, 51.5066],
+            [-0.1255, 51.5066],
+            [-0.1255, 51.5054],
+            [-0.127, 51.5054],
+            [-0.127, 51.5066]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-005",
+        "plot_no": "Plot-005",
+        "price": 11000,
+        "size": 410,
+        "fill_color": "#caffbf",
+        "description": "Shaded plot"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.125, 51.508],
+            [-0.1235, 51.508],
+            [-0.1235, 51.5068],
+            [-0.125, 51.5068],
+            [-0.125, 51.508]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-006",
+        "plot_no": "Plot-006",
+        "price": 9500,
+        "size": 380,
+        "fill_color": "#ffb4a2",
+        "description": "Close to entry gate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.123, 51.508],
+            [-0.1215, 51.508],
+            [-0.1215, 51.5068],
+            [-0.123, 51.5068],
+            [-0.123, 51.508]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-007",
+        "plot_no": "Plot-007",
+        "price": 13000,
+        "size": 470,
+        "fill_color": "#ffadad",
+        "description": "End-of-row plot"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.129, 51.5052],
+            [-0.1275, 51.5052],
+            [-0.1275, 51.504],
+            [-0.129, 51.504],
+            [-0.129, 51.5052]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-008",
+        "plot_no": "Plot-008",
+        "price": 12500,
+        "size": 460,
+        "fill_color": "#bde0fe",
+        "description": "Near greenbelt"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.127, 51.5052],
+            [-0.1255, 51.5052],
+            [-0.1255, 51.504],
+            [-0.127, 51.504],
+            [-0.127, 51.5052]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-009",
+        "plot_no": "Plot-009",
+        "price": 10500,
+        "size": 430,
+        "fill_color": "#caffbf",
+        "description": "Shaded north-east"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.125, 51.5052],
+            [-0.1235, 51.5052],
+            [-0.1235, 51.504],
+            [-0.125, 51.504],
+            [-0.125, 51.5052]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plot_id": "p-010",
+        "plot_no": "Plot-010",
+        "price": 9800,
+        "size": 395,
+        "fill_color": "#ffd6a5",
+        "description": "Close to service lane"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.123, 51.5052],
+            [-0.1215, 51.5052],
+            [-0.1215, 51.504],
+            [-0.123, 51.504],
+            [-0.123, 51.5052]
+          ]
+        ]
+      }
+    }
+  ]
+}
